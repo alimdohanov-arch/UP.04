@@ -1,0 +1,48 @@
+﻿<Window x:Class="HelpDesk.Views.TicketEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:HelpDesk.Views"
+        mc:Ignorable="d"
+        Title="TicketEditWindow" Height="450" Width="800">
+    <Grid>
+        <DataGrid x:Name="TicketsDataGrid"
+          Grid.Row="4"
+          AutoGenerateColumns="False"
+          IsReadOnly="True"
+          SelectionMode="Single"
+          CanUserAddRows="False">
+
+            <DataGrid.Columns>
+
+                <DataGridTextColumn Header="№"
+                            Binding="{Binding Id}"
+                            Width="60"/>
+
+                <DataGridTextColumn Header="Категория"
+                            Binding="{Binding Category}"
+                            Width="140"/>
+
+                <DataGridTextColumn Header="Описание"
+                            Binding="{Binding Description}"
+                            Width="*"/>
+
+                <DataGridTextColumn Header="Приоритет"
+                            Binding="{Binding Priority}"
+                            Width="110"/>
+
+                <DataGridTextColumn Header="Статус"
+                            Binding="{Binding Status}"
+                            Width="120"/>
+
+                <DataGridTextColumn Header="Дата"
+                            Binding="{Binding CreatedAt}"
+                            Width="150"/>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+    </Grid>
+</Window>
